@@ -1,0 +1,82 @@
+{
+  "buses": {
+    "A": {
+      "source": "GA"
+    },
+    "B": {
+      "source": "GB"
+    },
+    "C": {
+      "source": "PV1"
+    }
+  },
+  "sources": {
+    "GA": {
+      "formsGrid": true,
+      "rampKwS": 14,
+      "peakKw": 104,
+      "holdKWh": 32
+    },
+    "GB": {
+      "formsGrid": true,
+      "rampKwS": 8,
+      "peakKw": 76,
+      "holdKWh": 26
+    },
+    "PV1": {
+      "formsGrid": false,
+      "peakKw": 52,
+      "stableInputS": 9
+    }
+  },
+  "ties": {
+    "AB": {
+      "from": "A",
+      "to": "B",
+      "maxSlipHz": 0.12,
+      "maxAngleDeg": 10,
+      "maxSkewS": 2,
+      "travelS": [
+        2,
+        6
+      ]
+    },
+    "BC": {
+      "from": "B",
+      "to": "C",
+      "maxSlipHz": 0.1,
+      "maxAngleDeg": 8,
+      "maxSkewS": 2,
+      "travelS": [
+        3,
+        5
+      ]
+    }
+  },
+  "loads": {
+    "guard": {
+      "bus": "A",
+      "steadyKw": 26,
+      "startupKw": 42,
+      "inrushS": 3,
+      "minRunS": 160,
+      "latest": 110
+    },
+    "cold": {
+      "bus": "B",
+      "steadyKw": 36,
+      "startupKw": 69,
+      "inrushS": 8,
+      "minRunS": 120,
+      "latest": 143
+    },
+    "vent": {
+      "bus": "C",
+      "steadyKw": 12,
+      "startupKw": 23,
+      "inrushS": 3,
+      "minRunS": 45,
+      "latest": 184
+    }
+  }
+}

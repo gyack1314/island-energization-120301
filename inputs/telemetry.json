@@ -1,0 +1,172 @@
+{
+  "events": [
+    {
+      "receivedAt": 71,
+      "device": "GA",
+      "type": "mode",
+      "payload": {
+        "name": "grid-forming",
+        "epoch": "g1",
+        "kw": [
+          94,
+          104
+        ],
+        "at": 70
+      }
+    },
+    {
+      "receivedAt": 82,
+      "device": "GB",
+      "type": "mode",
+      "payload": {
+        "name": "grid-forming",
+        "epoch": "h4",
+        "kw": [
+          67,
+          76
+        ],
+        "at": 80
+      }
+    },
+    {
+      "receivedAt": 89,
+      "device": "guard",
+      "type": "run",
+      "payload": {
+        "action": "l01",
+        "stage": "energized",
+        "at": 88
+      }
+    },
+    {
+      "receivedAt": 101,
+      "device": "AB-sync",
+      "type": "sample",
+      "payload": {
+        "aAt": 96,
+        "bAt": 100,
+        "hzA": [
+          49.98,
+          50.01
+        ],
+        "hzB": [
+          49.98,
+          50.03
+        ],
+        "degrees": [
+          -15,
+          14
+        ]
+      }
+    },
+    {
+      "receivedAt": 109,
+      "device": "AB-sync",
+      "type": "sample",
+      "payload": {
+        "aAt": 107,
+        "bAt": 108,
+        "hzA": [
+          49.99,
+          50.01
+        ],
+        "hzB": [
+          50.02,
+          50.04
+        ],
+        "degrees": [
+          -5,
+          5
+        ]
+      }
+    },
+    {
+      "receivedAt": 111,
+      "device": "AB",
+      "type": "command-accepted",
+      "payload": {
+        "operation": "k37",
+        "desired": "closed",
+        "epoch": "s8",
+        "at": 110
+      }
+    },
+    {
+      "receivedAt": 112,
+      "device": "AB",
+      "type": "contact",
+      "payload": {
+        "operation": "k37",
+        "state": "moving",
+        "epoch": "s8",
+        "at": 112
+      }
+    },
+    {
+      "receivedAt": 113,
+      "device": "GA",
+      "type": "derate",
+      "payload": {
+        "epoch": "g1",
+        "kw": [
+          71,
+          81
+        ],
+        "at": 112
+      }
+    },
+    {
+      "receivedAt": 116,
+      "device": "AB",
+      "type": "link",
+      "payload": {
+        "state": "offline",
+        "at": 116
+      }
+    },
+    {
+      "receivedAt": 122,
+      "device": "AB",
+      "type": "contact",
+      "payload": {
+        "operation": "k29",
+        "state": "closed",
+        "epoch": "s7",
+        "at": 62
+      }
+    },
+    {
+      "receivedAt": 125,
+      "device": "cold",
+      "type": "run",
+      "payload": {
+        "action": "l02",
+        "stage": "start-waiting",
+        "at": 124
+      }
+    },
+    {
+      "receivedAt": 129,
+      "device": "AB",
+      "type": "contact",
+      "payload": {
+        "operation": "k37",
+        "state": "open",
+        "epoch": "s8",
+        "at": 127
+      }
+    },
+    {
+      "receivedAt": 138,
+      "device": "GB",
+      "type": "load-meter",
+      "payload": {
+        "at": 137,
+        "steadyKw": [
+          36,
+          39
+        ]
+      }
+    }
+  ]
+}
